@@ -1,0 +1,200 @@
+{
+  "iphone-13-pro": [
+    "/images/products/iphone-13-pro-1.webp",
+    "/images/products/iphone-13-pro-2.webp",
+    "/images/products/iphone-13-pro-3.webp"
+  ],
+  "samsung-galaxy-s10": [
+    "/images/products/samsung-galaxy-s10-1.webp",
+    "/images/products/samsung-galaxy-s10-2.webp",
+    "/images/products/samsung-galaxy-s10-3.webp"
+  ],
+  "oppo-f19-pro": [
+    "/images/products/oppo-f19-pro-1.webp",
+    "/images/products/oppo-f19-pro-2.webp",
+    "/images/products/oppo-f19-pro-3.webp"
+  ],
+  "macbook-pro-14": [
+    "/images/products/macbook-pro-14-1.webp",
+    "/images/products/macbook-pro-14-2.webp",
+    "/images/products/macbook-pro-14-3.webp"
+  ],
+  "dell-xps-13": [
+    "/images/products/dell-xps-13-1.webp",
+    "/images/products/dell-xps-13-2.webp",
+    "/images/products/dell-xps-13-3.webp"
+  ],
+  "asus-zenbook-pro": [
+    "/images/products/asus-zenbook-pro-1.webp",
+    "/images/products/asus-zenbook-pro-2.webp",
+    "/images/products/asus-zenbook-pro-3.webp"
+  ],
+  "airpods-max": [
+    "/images/products/airpods-max-1.webp"
+  ],
+  "apple-airpods": [
+    "/images/products/apple-airpods-1.webp",
+    "/images/products/apple-airpods-2.webp",
+    "/images/products/apple-airpods-3.webp"
+  ],
+  "smartwatch-gold": [
+    "/images/products/smartwatch-gold-1.webp",
+    "/images/products/smartwatch-gold-2.webp",
+    "/images/products/smartwatch-gold-3.webp"
+  ],
+  "galaxy-tab-s8": [
+    "/images/products/galaxy-tab-s8-1.webp",
+    "/images/products/galaxy-tab-s8-2.webp",
+    "/images/products/galaxy-tab-s8-3.webp",
+    "/images/products/galaxy-tab-s8-4.webp"
+  ],
+  "mens-plaid-shirt": [
+    "/images/products/mens-plaid-shirt-1.webp",
+    "/images/products/mens-plaid-shirt-2.webp",
+    "/images/products/mens-plaid-shirt-3.webp",
+    "/images/products/mens-plaid-shirt-4.webp"
+  ],
+  "mens-check-shirt": [
+    "/images/products/mens-check-shirt-1.webp",
+    "/images/products/mens-check-shirt-2.webp",
+    "/images/products/mens-check-shirt-3.webp",
+    "/images/products/mens-check-shirt-4.webp"
+  ],
+  "womens-suit-dress": [
+    "/images/products/womens-suit-dress-1.webp",
+    "/images/products/womens-suit-dress-2.webp",
+    "/images/products/womens-suit-dress-3.webp",
+    "/images/products/womens-suit-dress-4.webp"
+  ],
+  "womens-dress-pea": [
+    "/images/products/womens-dress-pea-1.webp",
+    "/images/products/womens-dress-pea-2.webp",
+    "/images/products/womens-dress-pea-3.webp",
+    "/images/products/womens-dress-pea-4.webp"
+  ],
+  "nike-air-jordan": [
+    "/images/products/nike-air-jordan-1.webp",
+    "/images/products/nike-air-jordan-2.webp",
+    "/images/products/nike-air-jordan-3.webp",
+    "/images/products/nike-air-jordan-4.webp"
+  ],
+  "puma-future-rider": [
+    "/images/products/puma-future-rider-1.webp",
+    "/images/products/puma-future-rider-2.webp",
+    "/images/products/puma-future-rider-3.webp",
+    "/images/products/puma-future-rider-4.webp"
+  ],
+  "leather-backpack": [
+    "/images/products/leather-backpack-1.webp",
+    "/images/products/leather-backpack-2.webp",
+    "/images/products/leather-backpack-3.webp"
+  ],
+  "womens-leather-bag": [
+    "/images/products/womens-leather-bag-1.webp",
+    "/images/products/womens-leather-bag-2.webp",
+    "/images/products/womens-leather-bag-3.webp"
+  ],
+  "mens-leather-watch": [
+    "/images/products/mens-leather-watch-1.webp",
+    "/images/products/mens-leather-watch-2.webp",
+    "/images/products/mens-leather-watch-3.webp"
+  ],
+  "ergonomic-chair": [
+    "/images/products/ergonomic-chair-1.webp",
+    "/images/products/ergonomic-chair-2.webp",
+    "/images/products/ergonomic-chair-3.webp"
+  ],
+  "living-room-sofa": [
+    "/images/products/living-room-sofa-1.webp",
+    "/images/products/living-room-sofa-2.webp",
+    "/images/products/living-room-sofa-3.webp"
+  ],
+  "table-lamp": [
+    "/images/products/table-lamp-1.webp"
+  ],
+  "ceramic-plant-pot": [
+    "/images/products/ceramic-plant-pot-1.webp",
+    "/images/products/ceramic-plant-pot-2.webp",
+    "/images/products/ceramic-plant-pot-3.webp",
+    "/images/products/ceramic-plant-pot-4.webp"
+  ],
+  "kitchen-blender": [
+    "/images/products/kitchen-blender-1.webp",
+    "/images/products/kitchen-blender-2.webp",
+    "/images/products/kitchen-blender-3.webp",
+    "/images/products/kitchen-blender-4.webp"
+  ],
+  "electric-induction-stove": [
+    "/images/products/electric-induction-stove-1.webp",
+    "/images/products/electric-induction-stove-2.webp",
+    "/images/products/electric-induction-stove-3.webp",
+    "/images/products/electric-induction-stove-4.webp"
+  ],
+  "microwave-oven": [
+    "/images/products/microwave-oven-1.webp",
+    "/images/products/microwave-oven-2.webp",
+    "/images/products/microwave-oven-3.webp",
+    "/images/products/microwave-oven-4.webp"
+  ],
+  "ck-one-perfume": [
+    "/images/products/ck-one-perfume-1.webp",
+    "/images/products/ck-one-perfume-2.webp",
+    "/images/products/ck-one-perfume-3.webp"
+  ],
+  "vaseline-skincare-lotion": [
+    "/images/products/vaseline-skincare-lotion-1.webp",
+    "/images/products/vaseline-skincare-lotion-2.webp",
+    "/images/products/vaseline-skincare-lotion-3.webp"
+  ],
+  "olay-body-wash": [
+    "/images/products/olay-body-wash-1.webp",
+    "/images/products/olay-body-wash-2.webp",
+    "/images/products/olay-body-wash-3.webp"
+  ],
+  "matte-lipstick": [
+    "/images/products/matte-lipstick-1.webp"
+  ],
+  "cricket-bat": [
+    "/images/products/cricket-bat-1.webp"
+  ],
+  "football-pro": [
+    "/images/products/football-pro-1.webp"
+  ],
+  "tennis-racket": [
+    "/images/products/tennis-racket-1.webp"
+  ],
+  "cricket-helmet": [
+    "/images/products/cricket-helmet-1.webp",
+    "/images/products/cricket-helmet-2.webp",
+    "/images/products/cricket-helmet-3.webp",
+    "/images/products/cricket-helmet-4.webp"
+  ],
+  "book-atomic-habits": [
+    "/images/products/book-atomic-habits-1.jpg"
+  ],
+  "book-psychology-of-money": [
+    "/images/products/book-psychology-of-money-1.jpg"
+  ],
+  "book-ikigai": [
+    "/images/products/book-ikigai-1.jpg"
+  ],
+  "book-rich-dad-poor-dad": [
+    "/images/products/book-rich-dad-poor-dad-1.jpg"
+  ],
+  "canon-dslr-camera": [
+    "/images/products/canon-dslr-camera-1.jpg",
+    "/images/products/canon-dslr-camera-2.jpg"
+  ],
+  "gym-dumbbells": [
+    "/images/products/gym-dumbbells-1.jpg"
+  ],
+  "yoga-mat": [
+    "/images/products/yoga-mat-1.jpg"
+  ],
+  "beard-trimmer": [
+    "/images/products/beard-trimmer-1.jpg"
+  ],
+  "running-shoes-sports": [
+    "/images/products/running-shoes-sports-1.jpg"
+  ]
+}

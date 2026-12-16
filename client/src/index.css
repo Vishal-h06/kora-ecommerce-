@@ -1,0 +1,60 @@
+@import "tailwindcss";
+@custom-variant dark (&:where(.dark, .dark *));
+
+@layer base {
+  :root {
+    --color-primary: #5546FF;
+    --color-secondary: #8B5CF6;
+    --color-accent: #FF647C;
+    --color-highlight: #FF9F43;
+    --color-success: #10B981;
+    --color-bg: #F7F5FF;
+    --color-card: #FFFFFF;
+    --color-text: #20213A;
+  }
+
+  .dark {
+    --color-bg: #101426;
+    --color-card: #1E2740;
+    --color-text: #F8FAFC;
+  }
+
+  body {
+    font-family: 'DM Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+    background-color: var(--color-bg);
+    color: var(--color-text);
+  }
+
+  .font-editorial {
+    font-family: 'Playfair Display', Georgia, serif;
+  }
+
+  button, a, select {
+    cursor: pointer;
+  }
+}
+
+.rail-scroll::-webkit-scrollbar {
+  height: 6px;
+}
+.rail-scroll::-webkit-scrollbar-track {
+  background: rgba(85, 70, 255, 0.08);
+  border-radius: 9999px;
+}
+.rail-scroll::-webkit-scrollbar-thumb {
+  background: #8B5CF6;
+  border-radius: 9999px;
+}
+.rail-scroll::-webkit-scrollbar-thumb:hover {
+  background: #5546FF;
+}
+
+@media print {
+  .no-print {
+    display: none !important;
+  }
+  body {
+    background: #ffffff !important;
+    color: #000000 !important;
+  }
+}
