@@ -1,4 +1,9 @@
-# BazaarKart.in — Amazon-Style Indian E-Commerce Platform & OMS
+<div align="center">
+  <img src="docs/banner.svg" alt="BazaarKart.in" width="100%" />
+  <br/><br/>
+  <a href="LICENSE"><img src="https://img.shields.io/badge/License-MIT-34D399?style=flat-square&labelColor=0F172A" alt="MIT License"/></a> <img src="https://img.shields.io/badge/Stack-React%20%2B%20Express%20%2B%20SQLite-F97316?style=flat-square&labelColor=0F172A" alt="Tech Stack"/>
+</div>
+
 
 A full-stack, production-oriented E-Commerce Product and Order Management System built with **React + TypeScript + Tailwind CSS**, **Node.js + Express**, and **SQLite (`node:sqlite`)** with Indian Rupee (`₹`) formatting, real product photography, role-based authentication, inventory management, and a full Admin Dashboard.
 
@@ -58,3 +63,17 @@ The SQLite database auto-seeds on first startup with 34+ products across 6 categ
 
 - **Admin Account**: `admin@bazaarkart.in` / `Admin@123456`
 - **Customer Account**: `arjun.sharma@example.in` / `Customer@123`
+
+
+## Storefront Banners
+
+<table>
+  <tr>
+    <td align="center" width="50%"><img src="client/public/images/banners/hero-electronics.jpg" alt="Electronics Banner" width="100%"/><br/><sub><strong>Electronics</strong></sub></td>
+    <td align="center" width="50%"><img src="client/public/images/banners/hero-fashion.jpg" alt="Fashion Banner" width="100%"/><br/><sub><strong>Fashion</strong></sub></td>
+  </tr>
+  <tr>
+    <td align="center" width="50%"><img src="client/public/images/banners/hero-fitness.jpg" alt="Fitness Banner" width="100%"/><br/><sub><strong>Fitness</strong></sub></td>
+    <td align="center" width="50%"><img src="client/public/images/banners/hero-home.jpg" alt="Home Banner" width="100%"/><br/><sub><strong>Home &amp; Living</strong></sub></td>
+  </tr>
+</table>
